@@ -18,9 +18,9 @@ This repository contains a comprehensive Vulnerability Assessment and Penetratio
 ---
 
 ## Core Testing Deliverables
-The project outcomes are structured into two comprehensive documentation files uploaded above:
-1. **OpenVAS Raw Scan Report.pdf**: Automated network infrastructure baseline assessment.
-2. **Metasploitable 2 Vulnerability Assessment Report.pdf**: Detailed documentation covering risk matrices, manual exploitation verification, and deep packet forensics.
+The project outcomes are structured into two comprehensive documentation files. Click below to view or download them directly:
+1. [Download / View OpenVAS Raw Scan Report.pdf](./OpenVAS%20Raw%20Scan%20Report.pdf)
+2. [Download / View Metasploitable 2 Vulnerability Assessment Report.pdf](./Metasploitable%202%20Vulnerability%20Assessment%20Report.pdf)
 
 ---
 
